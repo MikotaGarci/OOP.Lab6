@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.Properties.Resources.resources
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab06\Lab06\bin\Debug\Lab06.exe.config
+C:\Users\user\source\repos\Lab06\Lab06\bin\Debug\Lab06.exe
+C:\Users\user\source\repos\Lab06\Lab06\bin\Debug\Lab06.pdb
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.Form1.resources
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.exe
+C:\Users\user\source\repos\Lab06\Lab06\obj\Debug\Lab06.pdb
